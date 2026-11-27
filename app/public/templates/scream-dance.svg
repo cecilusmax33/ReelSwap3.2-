@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1030"/>
+      <stop offset="0.55" stop-color="#571c3d"/>
+      <stop offset="1" stop-color="#0b0e14"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="640" fill="url(#g)"/>
+  <circle cx="180" cy="250" r="105" fill="none" stroke="#ff4d5e" stroke-width="3" opacity="0.8"/>
+  <circle cx="180" cy="250" r="78" fill="none" stroke="#ffb02e" stroke-width="2" opacity="0.7"/>
+  <text x="180" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">SCREAM</text>
+  <text x="180" y="276" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ff4d5e">DANCE</text>
+  <text x="180" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#e8e8e8">TEMPLATE 001</text>
+  <text x="180" y="546" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#9aa5bd">0:14 · VERTICAL 9:16 · “SMALLTOWN BOY”</text>
+</svg>
